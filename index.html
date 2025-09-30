@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="s.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Manufacturing+Consent&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+VN+Guides&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+    <div class="random"></div>
+    <nav>
+        <ul class="container">
+            <img src="logo.png" alt="">
+            <li><a href="">Book</a></li>
+            <li><a href="">Trips</a></li>
+            <li><a href="#offers">Deals and offers</a></li>
+            <li><a href="">Check.in</a></li>
+            <li><a href="">Indigo BluChip</a></li>
+            <li class="ul2"><a href="IndiGo-Tariff-Sheet-2025-09-22.pdf">Tariff sheet</a></li>
+            <li class="ul3"><a href="#" id="loginToggle">Login</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="login-box">
+        <div class="enter">
+            <span>Admin Log In</span>
+        </div>
+        <br>
+        <small>Please enter your details</small>
+        <br><br>
+
+        <!-- Put your inputs inside a FORM -->
+        <form>
+            <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+
+            <div class="mb-3">
+                <label for="inputPassword5" class="form-label">Password</label>
+                <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock">
+                <div id="passwordHelpBlock" class="form-text">
+                    Must be 8–20 characters long.
+                </div>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                <label class="form-check-label" for="checkDefault">
+                    Remember me
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+    </div>
+
+
+
+    <section>
+        <div class=" container h1    main">
+            <p>Welcome to the Grand Runaway Fest!</p>
+        </div>
+
+    </section>
+    <section class="container  booking  shadow-lg  ">
+
+
+        <ul class="nav-item mb-3 ">
+            <li class="f1" id="same"><a href="">✈ Book a flight</a> </li>
+            <li class="f2" id="same"><a
+                    href="https://in.hotels.com/?locale=en_IN&siteid=300000036&semcid=HCOM-IN.UB.BING.GT-c-EN.HOTEL&semdtl=a1604887320.b11340307137629561.g1kwd-83770302063149:loc-90.e1c.m10b30667f63aa182b9aff0ea938bae65c.r1.c1.j1161285.k1.d183769468503493.h1e.i1.l1.n1.o1.p1.q1.s1.t1.x1.f1.u1.v1.w1&msclkid=0b30667f63aa182b9aff0ea938bae65c "
+                    target="_blank">🏨
+                    Book a hotel</a></li>
+
+        </ul>
+
+        <div class="mb-3">
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="tripType" id="oneWay">
+                <label class="form-check-label" for="oneWay">
+                    OneWay
+                </label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="tripType" id="roundTrip" checked>
+                <label class="form-check-label" for="roundTrip">
+                    RoundTrip
+                </label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="tripType" id="multiCity" checked>
+                <label class="form-check-label" for="multiCity">
+                    MultiCity
+                </label>
+            </div>
+        </div>
+        <div class="row g-3 ">
+            <div class="col-md-3">
+                <label for="" class="form-label ">From</label>
+                <div class="form-control " id="fromField">
+                    <span class="highlight">Delhi,del</span><br>
+
+                    <small>indira Gandhi International Airport</small>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <label for="" class="form-label">to</label>
+                <div class="form-control" id="toField">
+                    <span class="highlight">Going to ?</span> <br>
+                    <small>Search by place/airport</small>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <label for="" class="form-label">Departure</label>
+                <div class="form-control " id="toDate">
+                    <span class="highlight">20 Sep</span> <br>
+                    <small>Monday</small>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <label for="" class="form-label">Return</label><br>
+                <div class="form-control " id="fromTo">
+                    <small>Save more and enjoy
+                        up to <span style="color: #000099;">₹1000 off!</span> </small>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <label for="" class="form-label">Travellers + Special Fares</label>
+                <div class="form-control" id="travelTo">
+                    <span class="highlight">1 Passenger</span>
+                </div>
+            </div>
+
+            <div class="mt-3">
+                <span>Pay with</span> <a href=""><span class="underline-dotted">Cash</span></a>
+            </div>
+            <div>
+                <button class="tag-btn">Students</button>
+                <button class="tag-btn">Family & Friends</button>
+                <button class="tag-btn">+ Add Promo</button>
+                <button class="btn btn-search" id="m">Search</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+        <div class="container para  ">
+            <h2 class="text-muted mt-3">What's new</h2><br>
+            <p class="h1">find <span class="green">exclusive offers</span> and the best deals available for you.</p>
+        </div>
+    </section>
+
+
+    <section>
+
+        <div class="container back shadow-lg" id="offers" style="background-color: rgba(245, 245, 245, 0.866);">
+
+
+            <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="2000">
+                        <img src="great.jpg" class="d-block w-100 rounded-3" alt="...">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="hn.jpg" class="d-block w-100 rounded-3" alt="...">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="j.jpg" class="d-block w-100 rounded-3" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="10003.jpg" class="d-block w-100 rounded-3" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+
+            <!-- <div class=" my-4">
+                <div class="row">
+                    <div class="col-md-3  ">
+                        <img src="dn.jpg" alt="Image 1" class="img-fluid rounded-3" style="width:250px; height:200px;">
+                    </div>
+                    <div class="col-md-3  ">
+                        <img src="send.jpg" alt="Image 2" class="img-fluid rounded-3"
+                            style="width:250px; height:200px;">
+                    </div>
+                          <div class="col-md-6">
+                        <img src="enrol.jpg" alt="Image 2" class="img-fluid rounded-3"
+                            style="width:400px; height:600px;">
+                    </div>
+
+                      <div class="col-md-3 ">
+                        <img src="m.jpg" alt="Image 2" class="img-fluid rounded-3"
+                            style="width:250px; height:200px;">
+                    </div> 
+           
+                </div>
+             
+            </div>-->
+
+            <div class="md-12 my-4">
+                <div class="row">
+                    <div class="col-md-3 ">
+                        <img src="dn.jpg" alt="Image 1" class="img-fluid rounded-3" style="width:250px; height:200px;">
+                    </div>
+                    <div class="col-md-3  ">
+                        <img src="send.jpg" alt="Image 2" class="img-fluid rounded-3"
+                            style="width:250px; height:200px;">
+                    </div>
+                    <div class="col-md-6  ">
+                        <img src="enrol.jpg" alt="Image 2" class="img-fluid rounded-3"
+                            style="width:600px; height:600px;">
+                    </div>
+
+                    <div class="d my-4"></div>
+
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+        <div class="container my-5">
+
+
+            <div class="city-slider">
+
+
+                <div class="city-card   ">
+                    <img src="velaku.jpg" alt="">
+                    <div class="city-code">AYJ</div>
+                </div>
+                <div class="city-card ">
+                    <img src="built.jpg" alt="">
+                    <div class="city-code">BKK</div>
+                </div>
+                <div class="city-card   ">
+                    <img src="lion.jpg" alt="">
+                    <div class="city-code">BLR</div>
+                </div>
+                <div class="city-card   ">
+                    <img src="gate.jpg" alt="">
+                    <div class="city-code">DEL</div>
+                </div>
+                <div class="city-card d-none d-md-block bg-success ">
+                    <img src="tree.jpg" alt="">
+                    <div class="city-code">GOI</div>
+                </div>
+                <div class="city-card d-none d-md-block bg-success ">
+                    <img src="stachu.jpg" alt="">
+                    <div class="city-code">HYD</div>
+                </div>
+                <div class="city-card d-none d-md-block bg-success ">
+                    <img src="mountain.jpg" alt="">
+                    <div class="city-code">IXL</div>
+                </div>
+                <div class="city-card d-none d-md-block bg-success ">
+                    <img src="bridge.jpg" alt="">
+                    <div class="city-code">BOM</div>
+                </div>
+
+                <div class="city-card d-none d-md-block bg-success ">
+                    <img src="pnq.jpg" alt="">
+                    <div class="city-code">PNQ</div>
+                </div>
+
+            </div>
+
+        </div>
+        <section class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+
+
+                    <div class="col-md-6">
+                        <p class="fs-4">
+                            Embark on a journey of inspiration <br>
+                            with IndiGo,
+                            <span class="text-success">where discovery meets <br> the sky.</span>
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-6 text-center">
+                        <div class="ratio ratio-16x9 video-wrapper">
+                            <video class="custom-video" controls>
+                                <source src="v.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+
+
+                    <div class="explore">
+                        <button class="tag-btn method">explore</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container  ">
+
+            <div class="content row">
+                <div class="col-md-6">
+                    <p>Namaste Manchester:
+
+                        IndiGo announces its <br>
+                        long-haul debut with non- stop flights connecting <br> Mumbai and Manchester starting 01</p>
+
+                    <button class="tag-btn view">View more</button>
+                </div>
+                <div class="river col-md-6  my-4">
+                    <img src="river.jpeg" alt="" width="143px" height="159.33px" class="rounded-3">
+                </div>
+
+
+
+            </div>
+
+
+
+        </section>
+        <!-- <section>
+
+            <div class="container white rounded-3 my-4">
+                <div class="girl">
+                    <img src="snns.png" alt="" width="1250px" height="1000px" class="img-fluid">
+                   <div class="para-control"><p>Add more <span class="green"> 6E Add-ons </span><br>
+to your journey </p></div>
+                </div>
+            </div>
+
+        </section> -->
+        <section>
+            <div class="container my-4">
+                <div class="row position-relative">
+
+                    <div class="col-12">
+                        <img src="snns.png" alt="" class="img-fluid w-100 rounded-3">
+                    </div>
+
+
+                    <div class=" position-absolute top-0 start-0 p-3">
+                        <p class="para-control">
+                            Add more <span class="green">6E Add-ons</span><br>
+                            to your journey
+                        </p>
+                    </div>
+                    <div class="row control ">
+                        <div class="blt col-sm-3">
+
+                            <div class="con">
+                                <p class="h2">Pre book Fast forward at up to 50% discount</p>
+                                <p class="h6 my-4">Priority check-in and anytime boarding</p>
+                            </div>
+                        </div>
+                        <div class="blt col-sm-3">
+
+                            <div class="con">
+                                <p class="h2">Pre-paid excess baggage starting at ₹1515</p>
+                                <p class="h6 my-4">Excess baggage and additional piece</p>
+                            </div>
+                        </div>
+                        <div class="blt col-sm-3">
+
+                            <div class="con">
+                                <p class="h2">XL (Extra legroom) seat starting at ₹500</p>
+                                <p class="h6 my-4">Window, aisle or seat with extra legroom</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+        </section>
+
+
+
+        <section class="container">
+
+            <div class="daily">
+                <img src="2jn.png" alt="" class="img-fluid">
+            </div>
+        </section>
+
+        <div class="flight">
+            <img src="flight.gif" alt="">
+        </div>
+
+
+
+        <footer class="container ">
+            <div class="row blue ">
+
+                <div class="company col-md-3 my-4">
+                    <span>COMPANY</span><br>
+                    <a href="">About us</a> <br>
+                    <a href=""> IndiGo Green – ESG report</a> <br>
+                    <a href="">IndiGoReach - Our CSR initiatives</a> <br>
+                    <a href="">Board of Directors</a>
+                    <a href="">6E Eats</a>
+                    <a href="">Baggage</a>
+                    <a href="">Refund Claim</a>
+                    <a href="">Charter Services</a>
+                    <a href="">Hotels</a>
+                </div>
+                <div class="company col-md-3 my-4">
+                    <span>QUICK LINKS</span><br>
+                    <a href="">Tariff Sheet</a> <br>
+                    <a href=""> Developer Portal</a> <br>
+                    <a href="">Offers </a><br>
+                    <a href="">Board of Directors</a>
+                    <a href="">Leadership Team</a>
+                    <a href="">Investor Relations</a>
+                    <a href="">InterGlobe Enterprises</a>
+                    <a href="">Policy</a>
+                    <a href="">Transgender Persons Policy</a>
+                </div>
+                <div class="company col-md-3 my-4">
+                    <span> MEDIA</span><br>
+                    <a href="">Press releases</a> <br>
+                    <a href=""> Our awards</a> <br>
+                    <a href="">Testimonials </a><br>
+                    <a href="">Hello 6E Magazine</a> <br> <br>
+
+                </div>
+
+                <div class="company col-md-3 my-4">
+                    <span class="Download">Download App</span> <br>
+                    <img src="qr.png" alt="" width="100px" height="100px"> <br>
+                    <a href="">iOS / Android</a>
+                    <br> <br> <br> <br> <br> <br>
+
+                    <span>SOCIAL MEDIA</span> <br>
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+
+
+                    <br> <br>
+
+                </div>
+            </div>
+
+
+        </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        <script src="s.js"></script>
+        <script src="n.js"></script>
+</body>
+
+</html>

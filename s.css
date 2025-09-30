@@ -1,0 +1,381 @@
+body {
+    background-image: url(background.jpeg);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.random {
+    width: 10px;
+    height: 50px;
+    margin-left: 90px;
+    background-color: white;
+    margin-top: -30px;
+    z-index: 0;
+    position: fixed;
+}
+
+
+nav {
+    background-color: rgba(255, 255, 255, 0.5);
+    position: fixed;
+    margin-left: 90px;
+    width: 1400px;
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+
+
+
+
+nav ul {
+    display: flex;
+
+
+}
+
+ul img {
+    height: 45px;
+    width: 125px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 100px;
+}
+
+ul .ul2 a {
+    color: inherit;
+    position: relative;
+    left: 50px;
+}
+
+ul .ul3 a {
+    color: inherit;
+    text-decoration: none;
+    position: relative;
+    left: 50px;
+}
+
+header h1 {
+    font-family: 'Comfortaa', sans-serif;
+
+}
+
+.booking {
+    background-color: white;
+    height: auto;
+    width: 200px;
+    border-radius: 5px;
+}
+
+li a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: bolder;
+    gap: 10px;
+}
+
+.f1 {
+    background-color: #0a1db8;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    padding: 10px 30px;
+    color: white;
+    width: 600px;
+    contain: none;
+    text-align: center;
+}
+
+.f2 {
+
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    padding: 10px 30px;
+    color: black;
+    width: 500px;
+    contain: none;
+    text-align: center;
+}
+
+ul .nav-item li {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mb-3 {
+
+    font-weight: bold;
+    display: flex;
+    gap: 10px;
+
+}
+
+.highlight {
+    color: #000099;
+    font-weight: bold
+}
+
+.underline-dotted {
+    color: #000099;
+    border-bottom: 1px dotted #000099;
+}
+
+.mt-3 a {
+
+    color: inherit;
+    text-decoration: none;
+}
+
+.tag-btn {
+    border-radius: 30px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    padding: 6px 15px;
+    font-size: 13px;
+    margin-right: 8px;
+
+}
+
+
+
+.para p {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-size: 50px;
+
+
+}
+
+.green {
+    color: #209326;
+}
+
+.back {
+    background-color: white;
+    width: 100px;
+    height: auto;
+    border-radius: 20px;
+
+}
+
+.city-card {
+    width: 120px;
+    height: 180px;
+    border-radius: 50% / 35%;
+    overflow: hidden;
+    border: 4px solid #000099;
+    position: relative;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+/* .city-card-cd{
+    width: 120px;
+    height: 180px;
+    border-radius: 50% / 35%;
+    overflow: hidden;
+    border: 4px solid #000099;
+    position: relative;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+} */
+
+.city-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.city-slider {
+    display: flex;
+    gap: 1.5rem;
+    scroll-behavior: smooth;
+}
+
+.city-code {
+    position: absolute;
+    bottom: 8px;
+    right: 0;
+    left: 0;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+
+}
+
+.city-card:hover {
+    transform: scale(1.1);
+}
+
+.paran p {
+    font-size: 40px;
+    font-family: "EB Garamond", serif;
+}
+
+video {
+    border-radius: 10px;
+}
+
+.video-wrapper {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+.custom-video {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    /* rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    /* smooth shadow */
+    object-fit: cover;
+    /* keeps video properly scaled */
+}
+
+/* Optional: text styling */
+.fs-4 {
+    line-height: 1.6;
+}
+
+.method {
+    color: #000099;
+    border-color: #000099;
+    padding: 10px 50px;
+    font-size: 15px;
+}
+
+.content {
+    background-color: white;
+    height: 480px;
+    width: 350px;
+    font-size: 25px;
+}
+
+.view {
+    padding: 10px 20px;
+    background-color: #000099;
+    color: white;
+    font-weight: bold;
+}
+
+.white {
+    background-color: white;
+    height: 200px;
+}
+
+.para-control {
+    font-family: "EB Garamond", serif;
+    font-size: 50px;
+    color: white;
+}
+input{
+    width: 250px;
+border: none;
+}
+input:hover{
+
+}
+
+.pre p {
+    font-family: "EB Garamond", serif;
+    font-size: 30px;
+    color: white;
+}
+
+.blt {
+    background-color: white;
+    width: 100px;
+    height: 260px;
+    margin-right: 50px;
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.control {
+    position: relative;
+    left: 70px;
+    bottom: 300px;
+}
+
+h2 {
+    color: blue;
+}
+
+.daily {
+    opacity: 1.0;
+    z-index: -1;
+}
+.flight{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+        
+}
+.blue {
+    background-color: #000099;
+    height: auto;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-top: -190px;
+}
+
+.Download {
+    color: white;
+}
+
+.company {
+    color: white;
+
+}
+
+.company a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.login-box {
+  display: none; /* hidden by default */
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  position: relative; /* stays inside normal flow */
+  z-index: 100; /* ensure it’s above navbar if needed */
+}
+
+    .enter span {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+@media (max-width:1245px) {
+    nav {
+        display: none;
+
+    }
+}
+
+@media (max-width:768px) {
+
+    .para-control {
+        font-size: 1.5rem;
+    }
+
+    .blt {
+        display: none;
+    }
+}
+
+@media (max-width:480px) {
+
+}
